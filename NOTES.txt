@@ -1,3 +1,5 @@
 Final project checkpoints
 - setup-dht working with n=5 and year 1996
 - query-dht working for found and not found cases
+- leave-dht and join-dht rebuild flow tested
+- teardown-dht and graceful termination prepared for demo
